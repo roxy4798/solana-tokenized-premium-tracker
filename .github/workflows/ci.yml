@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - name: Secret scan (fail on committed keys)
+        run: |
+          if grep -RInE "x-cg-(demo|pro)-api-key[\"']?\s*[:=]\s*[\"'][A-Za-z0-9_-]{10,}" src public index.html 2>/dev/null; then
+            echo "Possible API key in source!" && exit 1
+          fi
+          if grep -RInE "api[_-]?key\s*=\s*['\"][A-Za-z0-9]{16,}['\"]" src 2>/dev/null; then
+            echo "Possible API key in source!" && exit 1
+          fi
+          echo "No secrets found in source."
