@@ -1,0 +1,41 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Video intermediates (final mp4 + srt are committed)
+video/raw/
+video/vo/
+video/voices/
+
+# Video intermediates (final demo.mp4 + voiceover.srt are committed)
+video/seg-*.mp4
+video/title.png
+video/end.png
+video/concat.txt
+test-results/

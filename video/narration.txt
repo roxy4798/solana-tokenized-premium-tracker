@@ -1,0 +1,13 @@
+Tokenized stocks like Apple and Tesla now trade on Solana, twenty four seven, while the stock itself only trades during market hours. So the Solana price drifts away from the reference price. A premium, or a discount. That gap looks like free money. Usually, it isn't.
+
+This tracker shows the gap, and the risk, live. Every row is a tokenized stock on Solana: the onchain price, the CoinGecko reference price, and the premium between them. All labelled with source and time.
+
+Click the biggest premium, and you see thirty days of premium history, the real Solana pools behind the price, with reserves and volume, and the risk warnings. A six percent premium on a forty thousand dollar pool is not an opportunity. It is thin liquidity.
+
+Then the execution check. We ask Jupiter what one hundred dollars in USDC actually buys right now. If the premium is smaller than the execution gap plus fees, there is no trade.
+
+Set your own alert thresholds. No login, no account. When a premium crosses your line, the row flags it, and the alert log records the symbol, the premium, and the time.
+
+Every number here is reproducible. The premium is the onchain price minus the reference price, divided by the reference price. Both legs are labelled, and the chart is built from real pool closes versus CoinGecko history.
+
+CoinGecko is the core: reference prices, RWA metadata, and Solana onchain data, through the official SDK, with no key required. The app runs with no key at all. Code, setup, and screenshots are in the repository.

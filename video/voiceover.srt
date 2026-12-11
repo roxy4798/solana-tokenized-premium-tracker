@@ -1,0 +1,68 @@
+1
+00:00:00,000 --> 00:00:07,117
+Tokenized stocks like Apple and Tesla now trade on Solana, twenty four seven, while the stock itself only trades during market hours.
+
+2
+00:00:07,467 --> 00:00:11,577
+So the Solana price drifts away from the reference price. A premium, or a discount.
+
+3
+00:00:11,927 --> 00:00:14,469
+That gap looks like free money. Usually, it isn't.
+
+4
+00:00:14,819 --> 00:00:17,478
+This tracker shows the gap, and the risk, live.
+
+5
+00:00:17,828 --> 00:00:24,345
+Every row is a tokenized stock on Solana: the onchain price, the CoinGecko reference price, and the premium between them.
+
+6
+00:00:24,345 --> 00:00:26,176
+All labelled with source and time.
+
+7
+00:00:26,526 --> 00:00:32,961
+Click the biggest premium, and you see thirty days of premium history, the real Solana pools behind the price, with reserves and volume.
+
+8
+00:00:32,961 --> 00:00:34,003
+And the risk warnings.
+
+9
+00:00:34,353 --> 00:00:39,658
+A six percent premium on a forty thousand dollar pool is not an opportunity. It is thin liquidity.
+
+10
+00:00:40,008 --> 00:00:44,478
+Then the execution check. We ask Jupiter what one hundred dollars in USDC actually buys right now.
+
+11
+00:00:44,828 --> 00:00:48,636
+If the premium is smaller than the execution gap plus fees, there is no trade.
+
+12
+00:00:48,986 --> 00:00:51,667
+Set your own alert thresholds. No login, no account.
+
+13
+00:00:51,667 --> 00:00:57,647
+When a premium crosses your line, the row flags it, and the alert log records the symbol, the premium, and the time.
+
+14
+00:00:57,997 --> 00:01:04,220
+Every number here is reproducible. The premium is the onchain price minus the reference price, divided by the reference price.
+
+15
+00:01:04,570 --> 00:01:09,388
+Both legs are labelled, and the chart is built from real pool closes versus CoinGecko history.
+
+16
+00:01:09,738 --> 00:01:17,668
+CoinGecko is the core: reference prices, RWA metadata, and Solana onchain data, through the official SDK, with no key required.
+
+17
+00:01:18,018 --> 00:01:22,813
+The app runs with no key at all. Code, setup, and screenshots are in the repository.
+
